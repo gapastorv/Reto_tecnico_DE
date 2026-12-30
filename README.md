@@ -1,4 +1,4 @@
-# Prueba técnica de Data Engineering
+# Reto técnico de Data Engineering
 
 Este repositorio contiene la resolución de una prueba práctica de conocimientos de **Data Engineer** desarrollada en el notebook [Prueba_Técnica_DE_Data_Engineer_Gabriel_Pastor.ipynb](./Prueba_Técnica_DE_Data_Engineer_Gabriel_Pastor.ipynb).
 
